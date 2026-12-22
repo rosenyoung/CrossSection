@@ -22,3 +22,9 @@ Signals/Data/*
 
 .gitignore
 
+
+# Project-specific local artifacts and required inputs
+!/.gitignore
+!/SignalDoc.csv
+!/Comparison_to_HLZ.csv
+!/Comparison_to_MetaReplications.csv
